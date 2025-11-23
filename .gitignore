@@ -7,3 +7,5 @@ workspace
 *.swp
 *.rej
 *.orig
+BootShim/BootShim.elf
+BootShim/BootShim.bin

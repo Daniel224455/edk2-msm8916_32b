@@ -16,7 +16,7 @@
   EmbeddedPkg/EmbeddedPkg.dec
   Msm8916Pkg/Msm8916Pkg.dec
 
-[BuildOptions.AARCH64]
+[BuildOptions.ARM]
   GCC:*_*_*_CC_FLAGS = -Wno-unused-value
 
 [LibraryClasses]

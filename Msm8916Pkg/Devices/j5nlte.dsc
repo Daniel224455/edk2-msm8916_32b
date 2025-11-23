@@ -4,7 +4,7 @@
   PLATFORM_VERSION               = 0.1
   DSC_SPECIFICATION              = 0x00010019
   OUTPUT_DIRECTORY               = Build/$(PLATFORM_NAME)
-  SUPPORTED_ARCHITECTURES        = AARCH64
+  SUPPORTED_ARCHITECTURES        = ARM
   BUILD_TARGETS                  = DEBUG|RELEASE
   SKUID_IDENTIFIER               = DEFAULT
   FLASH_DEFINITION               = Msm8916Pkg/Devices/j5nlte.fdf
@@ -12,7 +12,7 @@
 !include Msm8916Pkg/Msm8916Pkg.dsc
 
 [BuildOptions.common]
-  GCC:*_*_AARCH64_CC_FLAGS =
+  GCC:*_*_ARM_CC_FLAGS =
 
 [PcdsFixedAtBuild.common]
   # Simple FrameBuffer
